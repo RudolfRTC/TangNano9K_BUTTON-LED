@@ -1,0 +1,15 @@
+# Gowin EDA generated files
+impl/
+*.o
+*.gprj
+*.log
+*.rpt
+*.prj
+
+# Build outputs
+*.fs
+*.bin
+
+# Temporary files
+*~
+.DS_Store

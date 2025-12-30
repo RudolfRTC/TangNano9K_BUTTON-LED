@@ -1,0 +1,16 @@
+// Tang Nano 9K Pin Constraints
+// Button and LED connections
+
+// Buttons (active low)
+IO_LOC "btn1" 3;
+IO_PORT "btn1" PULL_MODE=UP;
+
+IO_LOC "btn2" 4;
+IO_PORT "btn2" PULL_MODE=UP;
+
+// LEDs (active high)
+IO_LOC "led1" 10;
+IO_PORT "led1" DRIVE=8;
+
+IO_LOC "led2" 11;
+IO_PORT "led2" DRIVE=8;
